@@ -1,0 +1,296 @@
+Uri: https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\ajax\libs\webfont\1.6.26\webfont.js
+Content Type: text/javascript
+
+Uri: https://assets.website-files.com/6024cb0edb66de5e830d3665/627e53784683b1957e96cddd_yahoo_cover.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\6024cb0edb66de5e830d3665\627e53784683b1957e96cddd_yahoo_cover.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/6024cb0edb66de5e830d3665/627e5378d6373f70c7d0f928_yir_cover.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\6024cb0edb66de5e830d3665\627e5378d6373f70c7d0f928_yir_cover.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/6024cb0edb66de5e830d3665/627e5378fe5cba6bd38b59df_rainfall_cover.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\6024cb0edb66de5e830d3665\627e5378fe5cba6bd38b59df_rainfall_cover.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/6024cb0edb66de5e830d3665/627e7d99ff7686d85319c42f_weglot_cover.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\6024cb0edb66de5e830d3665\627e7d99ff7686d85319c42f_weglot_cover.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcbf477b1adc04ae4ce0b6_favicon.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcbf477b1adc04ae4ce0b6_favicon.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcbf477b1adc56234ce0b7_webclip.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcbf477b1adc56234ce0b7_webclip.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcbf477b1adc5e784ce0c2_5e32977351fd9e7867622b1a_divider.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcbf477b1adc5e784ce0c2_5e32977351fd9e7867622b1a_divider.svg
+Content Type: image/svg+xml
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcbf477b1adca0174ce0c1_warning-for-dc.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcbf477b1adca0174ce0c1_warning-for-dc.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee8109e850301ccb665f_OpenSauceSans-Regular.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee8109e850301ccb665f_OpenSauceSans-Regular.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81350bd3e05e51024b_OpenSauceSans-SemiBold.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81350bd3e05e51024b_OpenSauceSans-SemiBold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee8137938a1aa0b5d6ee_OpenSauceSans-SemiBoldItalic.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee8137938a1aa0b5d6ee_OpenSauceSans-SemiBoldItalic.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81440f2dd6777d4886_OpenSauceSans-Bold.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81440f2dd6777d4886_OpenSauceSans-Bold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee815129147be945f247_OpenSauceSans-Italic.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee815129147be945f247_OpenSauceSans-Italic.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81522a55177f56b7c8_OpenSauceSans-LightItalic.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81522a55177f56b7c8_OpenSauceSans-LightItalic.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81642a37ac5c6f8447_OpenSauceSans-Medium.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81642a37ac5c6f8447_OpenSauceSans-Medium.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81bc7fe976deabc149_OpenSauceSans-Light.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81bc7fe976deabc149_OpenSauceSans-Light.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81c0f79320aaa12321_OpenSauceSans-MediumItalic.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81c0f79320aaa12321_OpenSauceSans-MediumItalic.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fcee81d0d01fb662cc244c_OpenSauceSans-BoldItalic.ttf
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fcee81d0d01fb662cc244c_OpenSauceSans-BoldItalic.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/62fd01412e03ae4ad2756673_R.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\62fd01412e03ae4ad2756673_R.svg
+Content Type: image/svg+xml
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63052d1a37d53a5866cc640a_graph lines.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63052d1a37d53a5866cc640a_graph lines.svg
+Content Type: image/svg+xml
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6305bd4f31eb124afb4e7cee_curved_line_hyperfocus_overlay.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6305bd4f31eb124afb4e7cee_curved_line_hyperfocus_overlay.svg
+Content Type: image/svg+xml
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6308baeee911e77d90160d74_graph.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6308baeee911e77d90160d74_graph.svg
+Content Type: image/svg+xml
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63105fc15ccb63edbafabf04_Play_button.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63105fc15ccb63edbafabf04_Play_button.svg
+Content Type: image/svg+xml
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6310683237560b56ee28f1a3_Step_3-p-500.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6310683237560b56ee28f1a3_Step_3-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6310683237560b56ee28f1a3_Step_3.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6310683237560b56ee28f1a3_Step_3.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631068327d53a5e86a0f8fdd_Step_2-p-500.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631068327d53a5e86a0f8fdd_Step_2-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631068327d53a5e86a0f8fdd_Step_2.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631068327d53a5e86a0f8fdd_Step_2.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63106832ff915b38d52b7d77_Step_4-p-500.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63106832ff915b38d52b7d77_Step_4-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63106832ff915b38d52b7d77_Step_4.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63106832ff915b38d52b7d77_Step_4.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-1080.jpg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-1080.jpg
+Content Type: image/jpg
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-1600.jpg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-1600.jpg
+Content Type: image/jpg
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-2000.jpg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-2000.jpg
+Content Type: image/jpg
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-500.jpg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-500.jpg
+Content Type: image/jpg
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-800.jpg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161-p-800.jpg
+Content Type: image/jpg
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\631855a3840368422aa5cb58_refokus_omr22_xeniabluhm-161.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63186bd47a27da8348303750_tick.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63186bd47a27da8348303750_tick.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322f5a333a9261284477b49_purple_arrow_new-p-500.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322f5a333a9261284477b49_purple_arrow_new-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322f5a333a9261284477b49_purple_arrow_new-p-800.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322f5a333a9261284477b49_purple_arrow_new-p-800.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322f5a333a9261284477b49_purple_arrow_new.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322f5a333a9261284477b49_purple_arrow_new.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322f764a14376c0cce3ebfe_black_arrow_black.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322f764a14376c0cce3ebfe_black_arrow_black.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322f8e9b305b02f2a7fee6b_purple_arrow_new-p-500.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322f8e9b305b02f2a7fee6b_purple_arrow_new-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322f8e9b305b02f2a7fee6b_purple_arrow_new.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322f8e9b305b02f2a7fee6b_purple_arrow_new.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322fd51aba663554fd7967a_arrow_1-p-500.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322fd51aba663554fd7967a_arrow_1-p-500.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/6322fd51aba663554fd7967a_arrow_1.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\6322fd51aba663554fd7967a_arrow_1.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63230945c62ab8f3f4c88fb1_Group 654940-p-1080.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63230945c62ab8f3f4c88fb1_Group 654940-p-1080.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63230945c62ab8f3f4c88fb1_Group 654940-p-500.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63230945c62ab8f3f4c88fb1_Group 654940-p-500.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63230945c62ab8f3f4c88fb1_Group 654940-p-800.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63230945c62ab8f3f4c88fb1_Group 654940-p-800.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/63230945c62ab8f3f4c88fb1_Group 654940.webp
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\63230945c62ab8f3f4c88fb1_Group 654940.webp
+Content Type: image/webp
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632da9676b69327ada4e9299_summon_cover.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632da9676b69327ada4e9299_summon_cover.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db8287cb35f2982de6b25_summon-slider-p-500.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db8287cb35f2982de6b25_summon-slider-p-500.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db8287cb35f2982de6b25_summon-slider.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db8287cb35f2982de6b25_summon-slider.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db82883b39024fb3011bb_weglot-slider-p-500.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db82883b39024fb3011bb_weglot-slider-p-500.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db82883b39024fb3011bb_weglot-slider.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db82883b39024fb3011bb_weglot-slider.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db8288b7a88c1a900281e_yahoo-slider-p-500.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db8288b7a88c1a900281e_yahoo-slider-p-500.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db8288b7a88c1a900281e_yahoo-slider.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db8288b7a88c1a900281e_yahoo-slider.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db828bc69240413f45915_year-in-review-slider.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db828bc69240413f45915_year-in-review-slider.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db828befab09a96a6b596_rainfall-slider-p-500.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db828befab09a96a6b596_rainfall-slider-p-500.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/632db828befab09a96a6b596_rainfall-slider.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\632db828befab09a96a6b596_rainfall-slider.png
+Content Type: image/png
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/css/showcase-websites.05d4f2b87.min.css
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\css\showcase-websites.05d4f2b87.min.css
+Content Type: text/css
+
+Uri: https://assets.website-files.com/62fcbf467b1adcb80d4ce04d/js/showcase-websites.b5a61a308.js
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\62fcbf467b1adcb80d4ce04d\js\showcase-websites.b5a61a308.js
+Content Type: text/javascript
+
+Uri: https://cdn.refokus.com/website/optimised-4x/project-rainfall.mp4
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\website\optimised-4x\project-rainfall.mp4
+Content Type: video/mp4
+
+Uri: https://cdn.refokus.com/website/optimised-4x/project-weglot.mp4
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\website\optimised-4x\project-weglot.mp4
+Content Type: video/mp4
+
+Uri: https://cdn.refokus.com/website/optimised-4x/project-yahoo.mp4
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\website\optimised-4x\project-yahoo.mp4
+Content Type: video/mp4
+
+Uri: https://cdn.refokus.com/website/optimised-4x/YIR21.mp4
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\website\optimised-4x\YIR21.mp4
+Content Type: video/mp4
+
+Uri: https://cdn.refokus.com/website/project-plexy_summon.webm
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\website\project-plexy_summon.webm
+Content Type: video/webm
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\ajax\libs\slick-carousel\1.8.1\slick.min.css
+Content Type: text/css
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\ajax\libs\slick-carousel\1.8.1\slick.min.js
+Content Type: application/javascript
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=62fcbf467b1adcb80d4ce04d
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\js\jquery-3.5.1.min.dc5e7f18c8.js
+Content Type: application/javascript
+
+Uri: https://d3e54v103j8qbb.cloudfront.net/static/custom-checkbox-checkmark.589d534424.svg
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\static\custom-checkbox-checkmark.589d534424.svg
+Content Type: image/svg+xml
+
+Uri: https://px.ads.linkedin.com/collect/?pid=3763588&fmt=gif&liSync=true
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\collect\index.htm
+Content Type: image/gif
+
+Uri: https://s3-us-west-2.amazonaws.com/s.cdpn.io/1295275/background-noise.png
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\s.cdpn.io\1295275\background-noise.png
+Content Type: image/png
+
+Uri: https://showcase.refokus.com/
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\index.htm
+Content Type: text/html
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-KLSTF5NDEN
+File Name: C:\Downloaded Web Sites\showcase.refokus.com\gtag\js
+Content Type: application/javascript
+
